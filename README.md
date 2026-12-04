@@ -127,4 +127,4 @@ Entender cómo usan realmente los clientes los servicios móviles para:
 
 ## Autor
 
-TU NOMBRE: [LinkedIn](https://www.linkedin.com/in/fernando-moreno-palacio-438556248/) | [GitHub](https://github.com/D-Fernando-A)
+Fernando Moreno Palacio: [LinkedIn](https://www.linkedin.com/in/fernando-moreno-palacio-438556248/) | [GitHub](https://github.com/D-Fernando-A)
